@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Audio for calm, focus, and rest.">
+  <title>Mitivox: sleep sounds that follow a plan</title>
+  <meta name="description" content="A sleep sound app for iPhone that plans the whole night. Rain until you fall asleep, a fan until 7, birds at 6:30. No account, no ads.">
   <meta property="og:title" content="Mitivox">
-  <meta property="og:description" content="Audio for calm, focus, and rest.">
+  <meta property="og:description" content="Rain until you fall asleep. Birds at 6:30. A sleep sound app that plans the whole night.">
   <meta property="og:image" content="images/mitivoxicon.png">
-  <title>Mitivox</title>
   <link rel="icon" type="image/png" href="images/mitivoxicon.png">
   <link rel="apple-touch-icon" href="images/mitivoxicon.png">
-  <meta name="theme-color" content="#0c0f1c">
+  <meta name="theme-color" content="#050608">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -18,73 +18,222 @@
 <header class="site-head">
   <div class="wrap site-head__inner">
     <a href="index.html" class="wordmark">
-      <img class="wordmark__icon" src="images/mitivoxicon.png" alt="" width="26" height="26" onerror="this.remove()">
+      <img class="wordmark__icon" src="images/mitivoxicon.png" alt="" width="28" height="28">
       Mitivox
     </a>
-    <nav class="site-nav">
+    <nav class="site-nav" aria-label="Main">
+      <a class="hide-sm" href="#plans">Night Plans</a>
+      <a class="hide-sm" href="#sounds">Sounds</a>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
     </nav>
   </div>
 </header>
 
-<main class="wrap">
+<main>
 
+  <!-- Hero -->
   <section class="hero">
-    <img class="hero__icon" src="images/mitivoxicon.png" alt="Mitivox app icon" width="60" height="60" onerror="this.remove()">
-    <h1 class="hero__title">Mitivox</h1>
-    <p class="hero__sub">
-      <span class="lead">Calm &middot; Focus &middot; Rest</span>
-    </p>
-
-    <div class="cta-slot">
-      <!-- App Store download button goes here at launch.
-           Replace the placeholder below with the linked App Store badge. -->
-      <span class="cta-placeholder">On the App Store soon</span>
+    <div class="wrap hero__grid">
+      <div>
+        <p class="hero__kicker"><b>New</b> Night Plans</p>
+        <h1>Rain until you fall asleep. <span>Birds at 6:30.</span></h1>
+        <p class="hero__lede">
+          Mitivox is a sleep sound app that plans the whole night.
+          <strong>Some sounds start when you press Play. Others wait for a clock time.</strong>
+          Go to bed early or late, and the morning still starts on time.
+        </p>
+        <div class="hero__actions">
+          <!-- Swap this span for the App Store badge link at launch. -->
+          <span class="btn btn--solid">Coming soon to the App Store</span>
+          <a class="btn btn--ghost" href="#plans">See how it works</a>
+        </div>
+        <p class="hero__note">For iPhone and iPad. No account. No ads.</p>
+      </div>
+      <div class="hero__phone">
+        <div class="phone">
+          <img src="images/screen-timeline.jpg" width="660" height="1434"
+               alt="A Night Plan in Mitivox: Calm Shore at bedtime, Brown Noise until 6:00 AM, then Morning Birds and Harp Sonatina.">
+        </div>
+      </div>
     </div>
   </section>
 
+  <!-- Night Plans demo -->
+  <section class="section" id="plans">
+    <div class="wrap">
+      <p class="label">Night Plans</p>
+      <h2>A sleep timer turns everything off at once. A plan doesn't have to.</h2>
+      <p class="section__intro">
+        Put sounds on a timeline the way you think about your night: something to fall asleep to,
+        something steady for the middle, something gentle to wake up. Then press Play and put the phone down.
+      </p>
+
+      <div class="demo" id="demo">
+        <div class="demo__top">
+          <p class="demo__q">Try it. Press Play at:</p>
+          <div class="seg" role="group" aria-label="Bedtime">
+            <button type="button" data-play="30">10:00 PM</button>
+            <button type="button" data-play="90" aria-pressed="true">11:00 PM</button>
+            <button type="button" data-play="180">12:30 AM</button>
+          </div>
+        </div>
+
+        <div class="tl">
+          <div class="tl__ruler" aria-hidden="true">
+            <span style="left:5%">10 PM</span>
+            <span style="left:25%">12 AM</span>
+            <span style="left:45%">2 AM</span>
+            <span style="left:65%">4 AM</span>
+            <span style="left:85%">6 AM</span>
+          </div>
+          <div class="tl__lanes">
+            <div class="tl__lane"><div class="tl__bar tl__bar--blue"  data-from="play" data-len="90"><b>Calm Shore</b><small>1 hr 30 min from Play</small></div></div>
+            <div class="tl__lane"><div class="tl__bar tl__bar--amber" data-from="play" data-to="510"><b>Brown Noise</b><small>until 6:00 AM</small></div></div>
+            <div class="tl__lane"><div class="tl__bar tl__bar--green" data-at="510" data-to="570"><b>Birds</b><small>at 6:00 AM</small></div></div>
+            <div class="tl__lane"><div class="tl__bar tl__bar--pink"  data-at="540" data-to="570"><b>Harp</b><small>at 6:30 AM</small></div></div>
+            <div class="tl__play" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <p class="demo__readout" id="readout" aria-live="polite"></p>
+        <div class="legend">
+          <span><i style="background:var(--l-blue)"></i>Moves with Play</span>
+          <span><i style="background:var(--l-amber)"></i>Starts with Play, stops at a set time</span>
+          <span><i style="background:var(--l-green)"></i>Set to a clock time</span>
+        </div>
+      </div>
+
+      <div class="rules">
+        <div>
+          <h3>Start when you press Play</h3>
+          <p>Fall-asleep sounds start with you, after a wait if you want one. Go to bed later and they move later.</p>
+        </div>
+        <div>
+          <h3>Stop at a time</h3>
+          <p>Run a fan until 7:00 AM or brown noise until 6. It doesn't matter when you started it.</p>
+        </div>
+        <div>
+          <h3>Start at a time</h3>
+          <p>Birds at 6:30, piano at 6:45. Wake-up sounds stay where you put them, every night.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screens -->
   <section class="section">
-    <p class="eyebrow">What's inside</p>
-    <h2 class="section__title">What you get</h2>
-    <ol class="features">
-      <li>
-        <span class="features__num">01</span>
-        <div class="features__body">
-          <h3>Sound library</h3>
-          <p>Looping audio: ambient textures, calming tones, and sounds across several genres. Every track is mastered for headphones and for speakers.</p>
-        </div>
-      </li>
-      <li>
-        <span class="features__num">02</span>
-        <div class="features__body">
-          <h3>Sleep and focus modes</h3>
-          <p>Looping and sleep timers. Sounds fade and layer, so you don't need to reach for your phone once you've settled in.</p>
-        </div>
-      </li>
-    </ol>
+    <div class="wrap">
+      <p class="label">In the app</p>
+      <h2>Built to be used half asleep.</h2>
+      <p class="section__intro">Big targets, dark screens, and settings written in plain sentences.</p>
+
+      <div class="screens">
+        <figure>
+          <div class="phone phone--sm"><img src="images/screen-clock-times.jpg" width="660" height="1434" loading="lazy" alt="Editing a sound: Starts when you press Play and plays until 6:00 AM."></div>
+          <figcaption><b>Each sound, in words</b>"Starts when you press Play and plays until 6:00 AM."</figcaption>
+        </figure>
+        <figure>
+          <div class="phone phone--sm"><img src="images/screen-plans.jpg" width="660" height="1434" loading="lazy" alt="The Night Plans list with saved plans and templates."></div>
+          <figcaption><b>Templates</b>Start from Rain to Rooster or Fan All Night and change what you like.</figcaption>
+        </figure>
+        <figure>
+          <div class="phone phone--sm"><img src="images/screen-sounds.jpg" width="660" height="1434" loading="lazy" alt="The sound library with Light Rain, Thunderstorm and Ocean Waves playing."></div>
+          <figcaption><b>Tap to play</b>Tap a sound to start it, tap again to stop. Play up to four at once.</figcaption>
+        </figure>
+        <figure>
+          <div class="phone phone--sm"><img src="images/screen-mixer.jpg" width="660" height="1434" loading="lazy" alt="The mixer with volume and left and right sliders for three sounds."></div>
+          <figcaption><b>Mixer</b>Volume and left/right position for each sound. Save it as a mix or turn it into a plan.</figcaption>
+        </figure>
+      </div>
+    </div>
   </section>
 
-  <section class="section publisher">
-    <p class="eyebrow">Developer and publisher</p>
-    <h2 class="section__title">Seven Kilo Enterprises LLC</h2>
-    <p>Mitivox is built and published by Seven Kilo Enterprises LLC, a company that makes privacy-respecting iOS apps.</p>
-    <p>Seven Kilo Enterprises LLC develops apps for iPhone and Apple Watch.</p>
-    <p class="meta">Incorporated in Florida, USA.</p>
+  <!-- Details -->
+  <section class="section">
+    <div class="wrap">
+      <p class="label">The details</p>
+      <h2>Small things that matter at 3 AM.</h2>
+
+      <div class="details">
+        <div class="detail">
+          <h3>Loops you won't hear</h3>
+          <p>Each recording has its ending blended into its beginning, inside the audio itself. When a sound repeats there's no gap, no click and no drop in volume.</p>
+        </div>
+        <div class="detail">
+          <h3>Music played by people</h3>
+          <p>Satie, Debussy, Chopin, Bach and Pachelbel, from public domain and Creative Commons recordings. Each piece plays all the way through, then starts over as the last note fades.</p>
+        </div>
+        <div class="detail">
+          <h3>Fades that take their time</h3>
+          <p>In a plan, any sound can fade in or out over as long as 90 minutes. The sleep timer fades too, so the room goes quiet slowly instead of all at once.</p>
+        </div>
+        <div class="detail">
+          <h3>Left and right</h3>
+          <p>Put the rain on one side and the fan on the other. Every sound in the mixer has its own volume and its own place in stereo.</p>
+        </div>
+        <div class="detail detail--clock">
+          <div>
+            <h3>A clock that won't light up the room</h3>
+            <p>Night Mode shows the time and what's playing in dim red on black, so checking the time doesn't wake you up. There's also an all-black screen, and you can pause from the lock screen or Control Center.</p>
+          </div>
+          <div class="mini-clock" aria-hidden="true">2:47<small>Brown Noise until 6:00 AM</small></div>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <section class="section contact">
-    <p class="eyebrow">Contact</p>
-    <h2 class="section__title">Questions?</h2>
-    <a class="contact__email" href="mailto:info@mitivox.com">info@mitivox.com</a>
+  <!-- Library -->
+  <section class="section" id="sounds">
+    <div class="wrap">
+      <p class="label">Sound library</p>
+      <h2>Real recordings, all in the app.</h2>
+
+      <div class="library">
+        <div>
+          <p class="library__count">51</p>
+          <p>Sounds and pieces of music, stored on your phone. Nothing streams, so it all works in airplane mode.</p>
+        </div>
+        <ul class="cats">
+          <li><b>Rain &amp; Storms</b><span>8</span><p>Light rain, rain on a tent, rain on the car, a thunderstorm, a tropical storm</p></li>
+          <li><b>Ocean &amp; Water</b><span>8</span><p>Calm shore, crashing surf, a mountain river, a forest creek, a waterfall</p></li>
+          <li><b>Birds &amp; Morning</b><span>8</span><p>Dawn chorus, blackbirds, a farm morning, a village rooster</p></li>
+          <li><b>Night, Wind &amp; Fire</b><span>6</span><p>A forest at night, porch crickets, a campfire, wind in the trees</p></li>
+          <li><b>People &amp; Places</b><span>4</span><p>A coffee shop, cafe chatter, a busy restaurant</p></li>
+          <li><b>Noise &amp; Fans</b><span>5</span><p>White, pink and brown noise, a box fan, a deep fan</p></li>
+          <li><b>Music</b><span>12</span><p>Gymnop&eacute;die No. 1, Clair de Lune, a Chopin nocturne, the Goldberg Aria, Air on the G String, Pachelbel's Canon, harp</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Privacy -->
+  <section class="section">
+    <div class="wrap">
+      <div class="plain">
+        <h2>No account. No ads. No tracking.</h2>
+        <p>Mitivox never asks who you are. Your mixes and plans are saved on your phone and nowhere else. The <a href="privacy.html">privacy policy</a> is short and says exactly that.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Closing -->
+  <section class="section closing">
+    <div class="wrap">
+      <img src="images/mitivoxicon.png" alt="Mitivox app icon" width="84" height="84">
+      <h2>Coming soon to the App Store.</h2>
+      <p class="section__intro">Questions, ideas, or a sound you'd like us to add? Write to us. We read every email.</p>
+      <div class="hero__actions">
+        <a class="btn btn--ghost" href="mailto:info@mitivox.com">info@mitivox.com</a>
+      </div>
+    </div>
   </section>
 
 </main>
 
 <footer class="site-foot">
   <div class="wrap site-foot__inner">
-    <nav class="site-foot__links">
+    <nav class="site-foot__links" aria-label="Footer">
       <a href="privacy.html">Privacy Policy</a>
       <a href="terms.html">Terms of Use</a>
       <a href="terms.html#eula">EULA</a>
@@ -92,12 +241,71 @@
       <a href="mailto:info@mitivox.com">Contact</a>
     </nav>
     <p class="site-foot__copy">
-      &copy; 2026 Seven Kilo Enterprises LLC. All rights reserved. Incorporated in Florida, USA.<br>
+      Mitivox is made by Seven Kilo Enterprises LLC, an independent developer of iPhone apps, incorporated in Florida, USA.<br>
+      &copy; 2026 Seven Kilo Enterprises LLC. All rights reserved.
       Apple and the Apple logo are trademarks of Apple Inc. App Store is a service mark of Apple Inc.
     </p>
   </div>
 </footer>
 
+<script>
+(function () {
+  // The demo timeline runs from 9:30 PM to 7:30 AM: 600 minutes.
+  var SPAN = 600;
+  var demo = document.getElementById('demo');
+  var bars = demo.querySelectorAll('.tl__bar');
+  var marker = demo.querySelector('.tl__play');
+  var readout = document.getElementById('readout');
+  var buttons = demo.querySelectorAll('.seg button');
+
+  function clock(min) {
+    var t = (21 * 60 + 30 + min) % (24 * 60);
+    var h = Math.floor(t / 60), m = t % 60;
+    var ap = h < 12 ? 'AM' : 'PM';
+    h = h % 12 || 12;
+    return h + ':' + (m < 10 ? '0' : '') + m + ' ' + ap;
+  }
+  function pct(min) { return (min / SPAN * 100) + '%'; }
+
+  function render(play) {
+    bars.forEach(function (bar) {
+      var start = bar.dataset.from === 'play' ? play : +bar.dataset.at;
+      var end = bar.dataset.len ? start + +bar.dataset.len : +bar.dataset.to;
+      bar.style.left = pct(start);
+      bar.style.width = pct(Math.max(end - start, 4));
+    });
+    marker.style.left = pct(play);
+    requestAnimationFrame(function () {
+      bars.forEach(function (bar) {
+        var w = bar.getBoundingClientRect().width;
+        var mid = parseFloat(bar.style.left) + parseFloat(bar.style.width) / 2;
+        bar.dataset.name = bar.querySelector('b').textContent;
+        bar.classList.toggle('is-short', w < 120);
+        bar.classList.toggle('is-tiny', w < 70);
+        bar.classList.toggle('out-left', mid > 50);
+        bar.classList.toggle('out-right', mid <= 50);
+      });
+    });
+    readout.innerHTML =
+      'Press Play at <strong>' + clock(play) + '</strong>. ' +
+      'Calm Shore plays until <strong>' + clock(play + 90) + '</strong>. ' +
+      'Brown noise runs until <strong>6:00 AM</strong>. ' +
+      'Birds come in at <strong>6:00</strong> and harp at <strong>6:30</strong>, same as every night.';
+  }
+
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      buttons.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      render(+b.dataset.play);
+    });
+  });
+  window.addEventListener('resize', function () {
+    var on = demo.querySelector('.seg [aria-pressed="true"]');
+    render(+on.dataset.play);
+  });
+  render(90);
+})();
+</script>
+
 </body>
 </html>
-
