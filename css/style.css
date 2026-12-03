@@ -526,6 +526,11 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .doc__body li { margin-top: .4rem; }
 .doc__body li::marker { color: var(--accent); }
 .doc__body strong { color: var(--text); font-weight: 600; }
+.doc__body ul.credits { padding-left: 0; list-style: none; }
+.doc__body ul.credits li { margin-top: 0; padding: .8rem 0; border-top: 1px solid var(--line); }
+.doc__body ul.credits b { display: block; color: var(--text); font-weight: 600; }
+.doc__body ul.credits span { display: block; font-size: .93rem; overflow-wrap: anywhere; }
+.doc__body ul.credits small { display: block; margin-top: .15rem; color: var(--text-3); font-size: .82rem; }
 .doc__body hr { border: 0; border-top: 1px solid var(--line); margin-top: 3.5rem; }
 .doc__body .submeta { margin-top: .7rem; color: var(--text-3); font-size: .9rem; }
 
