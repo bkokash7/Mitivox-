@@ -130,6 +130,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .btn--ghost:hover { background: var(--panel); }
 .btn svg { width: 18px; height: 18px; flex: none; }
 
+/* App Store badge: Apple's artwork, shown at button height, never restyled */
+.badge-as { display: inline-flex; line-height: 0; transition: opacity .18s; }
+.badge-as img { display: block; height: 48px; width: auto; }
+.badge-as:hover { opacity: .86; text-decoration: none; }
+.badge-as:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 9px; }
+
 /* ---------- Hero ---------- */
 
 .hero { padding-block: 3.5rem 4rem; overflow: hidden; }
