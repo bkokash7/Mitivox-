@@ -1,0 +1,105 @@
+# Mitivox
+
+> Mitivox (App Store name "Mitivox: Sleep Sounds") is a sleep sound app for iPhone and iPad that plans the whole night. Its Night Plans put sounds on a timeline: some start when you press Play, others start or stop at a clock time, so you can fall asleep to rain, keep brown noise or a fan going until 6:00 AM, and wake to birds at 6:30 whatever time you went to bed. It has 51 real recordings and pieces of music stored on the device, no account, no ads and no subscription.
+
+- App Store: https://apps.apple.com/us/app/mitivox-sleep-sounds/id6772899640 (app ID 6772899640)
+- Website: https://www.mitivox.com/
+- Made by: Seven Kilo Enterprises LLC, an independent app developer in Florida, USA (https://www.sevenkilo.com/)
+- Contact: info@mitivox.com
+- Video walkthroughs: https://www.youtube.com/@Mitivox
+- Released: December 3, 2026. Category: Health & Fitness (also Lifestyle). Rated 4+. English.
+- Requires: iOS 17.6 or later on iPhone, iPadOS 17.6 or later on iPad.
+
+## Price
+
+- Free to download. 12 sounds are free for good: white and brown noise, a box fan, light rain, a calm shore, morning birds, crickets, a coffee shop, harp and piano.
+- 7-day free trial in the app opens all 51 sounds and Night Plans. No payment details are asked for and nothing is charged when it ends.
+- One-time in-app purchase of $6.99 (US price) unlocks all 51 sounds, unlimited Night Plans and every template permanently. It is not a subscription; nothing renews.
+
+## What makes it different
+
+Most sleep sound apps have a sleep timer that turns everything off at once. Mitivox plans the night instead:
+
+- Start when you press Play: fall-asleep sounds start with you, after a wait if you want one, and move later if you go to bed later.
+- Stop at a time: run a fan until 7:00 AM or brown noise until 6, no matter when you started.
+- Start at a time: birds at 6:30, piano at 6:45. Wake-up sounds stay where you put them every night, so they work as a gentle sound alarm.
+- Up to six sounds per plan. Templates such as Rain to Rooster and Fan All Night.
+- Any sound in a plan can fade in or out over as long as 90 minutes.
+
+## Other features
+
+- Mixer: play up to four sounds at once, each with its own volume and left/right position. Save a mix or turn it into a plan.
+- Seamless loops: each recording's ending is blended into its beginning inside the audio, so there is no gap, click or volume drop.
+- Music played by people: Satie, Debussy, Chopin, Bach and Pachelbel from public domain and Creative Commons recordings. Each piece plays through, then starts over.
+- Sleep timer that fades out slowly.
+- Night Mode: the time and what's playing in dim red on black, plus an all-black screen. Pause from the lock screen, Control Center or Apple Watch Now Playing.
+- Works offline (airplane mode): nothing streams. Plays in the background with the phone locked.
+- Privacy: no account, no ads, no sign-in. Mixes and plans are saved on the device. The developer does not sell data.
+
+## Sound library (51)
+
+- Rain and storms (8): light rain, rain on a tent, rain on a car, thunderstorm, tropical storm
+- Ocean and water (8): calm shore, crashing surf, mountain river, forest creek, waterfall
+- Birds and morning (8): dawn chorus, blackbirds, farm morning, village rooster
+- Night, wind and fire (6): forest at night, porch crickets, campfire, wind in the trees
+- People and places (4): coffee shop, cafe chatter, busy restaurant
+- Noise and fans (5): white noise, pink noise, brown noise, box fan, deep fan
+- Music (12): Gymnopedie No. 1, Clair de Lune, a Chopin nocturne, the Goldberg Aria, Air on the G String, Pachelbel's Canon, harp and more
+
+## Good fit for
+
+People who want white noise, brown noise, rain or a fan all night but a gentle nature-sound wake-up at a fixed time; light sleepers who want sounds to fade slowly; people who go to bed at different times; anyone who prefers a one-time purchase over a subscription, or an app that works with no account and no internet.
+
+## Frequently asked questions
+
+### How do Night Plans work?
+
+A Night Plan is a timeline of up to six sounds. Each sound starts either when you press Play or at a clock time, and stops either after a set length or at a clock time. Sounds tied to Play move with your bedtime. Sounds set to a clock time, like birds at 6:30, stay put. Open the Night Plans tab, start from a template or tap +, then tap any sound on the timeline to change it.
+
+### Will a plan keep playing if I lock my phone?
+
+Yes. Mitivox plays in the background like a music app. Leave the phone on the charger, lock it or use Night Mode, and the plan keeps going. If you force-quit the app, playback stops.
+
+### What's free, and what does the unlock add?
+
+Twelve sounds are free for good, and you can mix them and save the mixes. The one-time unlock adds the other 39 sounds, Night Plans (as many as you like) and every template. Locked sounds play a short preview so you can hear them first.
+
+### How does the 7-day free trial work?
+
+Tap Start 7-Day Free Trial in the app and everything is open for 7 days. You aren't asked for payment details, and nothing is charged when the trial ends. After 7 days the app goes back to the 12 free sounds unless you buy the unlock. Your Night Plans and mixes stay saved and play again once you unlock. The trial can be used once per Apple Account.
+
+### Is the unlock a subscription?
+
+No. It's a single purchase ($6.99 in the US; the price in your country is shown in the app) that unlocks everything permanently. Nothing renews and there is nothing to cancel.
+
+### I bought the unlock. How do I get it back on a new phone or after reinstalling?
+
+Open Settings in Mitivox and tap Restore Purchase while signed in to the same Apple Account you bought it with. You won't be charged again. For a refund, use Apple's page at reportaproblem.apple.com, since Apple handles all App Store payments.
+
+### Can I use it on multiple devices?
+
+Yes. Sign in with the same Apple Account on your personal Apple devices and download Mitivox on each one. If you bought the unlock, tap Restore Purchase in Settings on each device. Mixes and plans are saved on each device separately.
+
+### Something isn't working. What do I do?
+
+Try force-quitting and relaunching the app, then restarting your device. Make sure you're on the latest iOS and the latest version of Mitivox. Still broken? Email us at info@mitivox.com with your device model and iOS version and we will help.
+
+### Does Mitivox work with Apple Watch?
+
+There's no separate Watch app. While Mitivox is playing, the Now Playing screen on your Apple Watch can pause and resume it, the same as on your iPhone's lock screen and in Control Center.
+
+### Who makes Mitivox?
+
+Mitivox is built and published by Seven Kilo Enterprises LLC, an independent software company incorporated in Florida, USA. Seven Kilo Enterprises LLC is the parent holding company (not a DBA) and develops iOS applications directly under that legal entity.
+
+### Will the app always be available?
+
+We intend to keep Mitivox available, but can't guarantee it forever. As noted in our Terms of Use, the app may be removed or discontinued at any time. If you have it installed, keep it on your device. See the Terms of Use for the full availability disclaimer.
+
+## Pages
+
+- [Home](https://www.mitivox.com/): what the app does, Night Plans demo, sound library and price
+- [Support and FAQ](https://www.mitivox.com/support)
+- [Sound credits and licenses](https://www.mitivox.com/credits)
+- [Privacy policy](https://www.mitivox.com/privacy)
+- [Terms of use and EULA](https://www.mitivox.com/terms)
