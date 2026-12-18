@@ -11,6 +11,11 @@ Static site for the Mitivox sleep sounds app. Cloudflare Pages publishes `main` 
 - `404.html` makes unknown addresses return a real 404 instead of the home page.
 - Links use clean addresses (`/privacy`, not `privacy.html`), which is how Cloudflare Pages serves them.
 
+## Email address (owner's rule, 18 Dec 2026)
+
+- Never write the email address or a `mailto:` link in a page, structured data or `llms.txt`. Link to `/contact` instead.
+- `contact.html` shows the address only after a button press; `js/contact.js` puts it together in the browser. The page is `noindex`, blocked in `robots.txt` and left out of `sitemap.xml`.
+
 ## After a change
 
 1. Push to `main` and wait for Cloudflare to deploy.

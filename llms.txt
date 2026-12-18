@@ -5,7 +5,7 @@
 - App Store: https://apps.apple.com/us/app/mitivox-sleep-sounds/id6772899640 (app ID 6772899640)
 - Website: https://www.mitivox.com/
 - Made by: Seven Kilo Enterprises LLC, an independent app developer in Florida, USA (https://www.sevenkilo.com/)
-- Contact: info@mitivox.com
+- Contact: https://www.mitivox.com/contact
 - Video walkthroughs: https://www.youtube.com/@Mitivox
 - Released: December 3, 2026. Category: Health & Fitness (also Lifestyle). Rated 4+. English.
 - Requires: iOS 17.6 or later on iPhone, iPadOS 17.6 or later on iPad.
@@ -82,7 +82,7 @@ Yes. Sign in with the same Apple Account on your personal Apple devices and down
 
 ### Something isn't working. What do I do?
 
-Try force-quitting and relaunching the app, then restarting your device. Make sure you're on the latest iOS and the latest version of Mitivox. Still broken? Email us at info@mitivox.com with your device model and iOS version and we will help.
+Try force-quitting and relaunching the app, then restarting your device. Make sure you're on the latest iOS and the latest version of Mitivox. Still broken? Contact us through https://www.mitivox.com/contact with your device model and iOS version and we will help.
 
 ### Does Mitivox work with Apple Watch?
 
